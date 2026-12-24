@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+uploads/
+server/storage/
+npm-debug.log*
